@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b33">
+  <meta name="description" content="Football Pulse — Uganda football stories, quizzes and fan challenges.">
+  <title>Football Pulse | Uganda</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="logo">FP<span>●</span></div>
+  <div class="brand"><p class="eyebrow">UGANDA FOOTBALL, IN ONE PLACE</p><h1>FOOTBALL <b>PULSE</b></h1></div>
+  <button class="share" id="shareBtn" aria-label="Share Football Pulse">↗</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-text"><span class="pill">🇺🇬 MADE FOR UGANDAN FANS</span><h2>Feel the<br><em>football pulse.</em></h2>
+    <p>Uganda football stories, fan knowledge and challenges — all in one place.</p>
+    <button class="lime-btn" id="playQuiz">TAKE THE QUIZ <span>→</span></button></div>
+    <div class="hero-ball" aria-hidden="true">⚽</div>
+    <div class="hero-lines"></div>
+  </section>
+
+  <section class="section-head"><div><p class="eyebrow">YOUR HOME OF THE GAME</p><h2>Explore Football</h2></div><span class="status"><i></i> FAN MODE</span></section>
+  <section class="tiles">
+    <button class="tile uganda" data-view="uganda"><span class="tile-icon">🇺🇬</span><b>Uganda Focus</b><small>National teams and local game</small><span class="arrow">↗</span></button>
+    <button class="tile quiz" data-view="quiz"><span class="tile-icon">🧠</span><b>Football Quiz</b><small>Test your football knowledge</small><span class="arrow">↗</span></button>
+    <button class="tile facts" data-view="facts"><span class="tile-icon">📚</span><b>Know the Game</b><small>Rules, roles and football facts</small><span class="arrow">↗</span></button>
+    <button class="tile challenge" data-view="challenge"><span class="tile-icon">🏆</span><b>Fan Challenge</b><small>Fresh challenges are coming</small><span class="arrow">↗</span></button>
+  </section>
+
+  <section class="daily">
+    <div class="daily-top"><p class="eyebrow">QUICK FAN QUESTION</p><span>01 / 01</span></div>
+    <h3>What is the nickname of Uganda's senior men's national football team?</h3>
+    <div class="answers" id="dailyAnswers"><button data-answer="The Cranes">The Cranes</button><button data-answer="The Lions">The Lions</button><button data-answer="The Leopards">The Leopards</button></div>
+    <p class="feedback" id="dailyFeedback" aria-live="polite"></p>
+  </section>
+
+  <section class="section-head"><div><p class="eyebrow">START WITH THE BASICS</p><h2>Uganda Football</h2></div></section>
+  <section class="uganda-panel">
+    <div class="flag">🇺🇬</div><div><h3>The beautiful game at home</h3><p>Explore Uganda's national teams, football history and domestic competitions. We’ll add verified updates as the app grows.</p><button class="text-btn" data-view="uganda">EXPLORE UGANDA FOOTBALL →</button></div>
+  </section>
+  <p class="disclaimer">Football Pulse is an independent fan project. It is not affiliated with FUFA, FIFA, any league or club.</p>
+</main>
+<nav class="bottom-nav"><button class="active" data-view="home">⌂<small>Home</small></button><button data-view="uganda">🇺🇬<small>Uganda</small></button><button data-view="quiz">◉<small>Quiz</small></button><button data-view="about">☰<small>About</small></button></nav>
+
+<dialog id="quizDialog"><div class="modal-head"><div><p class="eyebrow">FOOTBALL PULSE CHALLENGE</p><span id="qProgress" class="muted"></span></div><button class="close" id="closeQuiz">✕</button></div><h2 id="qText"></h2><div id="qOptions" class="options"></div><p id="qFeedback" class="feedback"></p><button id="nextQ" class="lime-btn wide" hidden>NEXT QUESTION →</button></dialog>
+<dialog id="infoDialog"><button class="close float-close" id="closeInfo">✕</button><p class="eyebrow" id="infoKicker">FOOTBALL PULSE</p><h2 id="infoTitle"></h2><div id="infoBody" class="info-body"></div></dialog>
+<script src="app.js"></script>
+</body></html>

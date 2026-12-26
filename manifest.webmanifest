@@ -1,0 +1,10 @@
+{
+  "name": "Football Pulse",
+  "short_name": "Football Pulse",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f9",
+  "theme_color": "#101b33",
+  "description": "Uganda football stories, quizzes and fan challenges.",
+  "icons": []
+}
